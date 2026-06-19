@@ -11,54 +11,55 @@ redirect_from:
 
 Education
 ======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
+* Incoming Ph.D. student in Computer Science, Brandeis University
+* Advisor: Prof. Kostas Solomos
+* B.Sc. in Computer Science, BRAC University, Dhaka, Bangladesh, 2022
+* GPA: 3.84; Highest Distinction
 
-Work experience
+Research Interests
 ======
-* Spring 2024: Academic Pages Collaborator
-  * GitHub University
-  * Duties includes: Updates and improvements to template
-  * Supervisor: The Users
+* Web security
+* Large language models
+* Software engineering
+* Program analysis
+* Secure systems
+* Mutation testing and equivalent mutant analysis
 
-* Fall 2015: Research Assistant
-  * GitHub University
-  * Duties included: Merging pull requests
-  * Supervisor: Professor Hub
+Experience
+======
+* Junior Engineer, IT Department, IDLC Finance PLC
+* Software Developer - Artificial Intelligence, Invisible Technologies
+* Software Engineering Research Intern, University of Illinois Urbana-Champaign
+* Intern, Information and Digital Technology, British American Tobacco
 
-* Summer 2015: Research Assistant
-  * GitHub University
-  * Duties included: Tagging issues
-  * Supervisor: Professor Git
-  
-Skills
+Research Experience
 ======
-* Skill 1
-* Skill 2
-  * Sub-skill 2.1
-  * Sub-skill 2.2
-  * Sub-skill 2.3
-* Skill 3
+* University of Illinois Urbana-Champaign, 2024
+* Worked with Prof. Darko Marinov on mutation testing and equivalent mutant analysis in real-world Java projects
+* Developed LLM-based filtering and automation for mutant triaging
 
-Publications
+Publications and Projects
 ======
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
+* "Optimization of Deep CNN-based Bangla Sign Language Recognition using XGBoost classifier," 9th International Conference on Computer Technology Applications
+* Bachelor's thesis: "Authentication of Devices using Blockchain," BRAC University
+
+Honors
 ======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
+* Vice Chancellor's List, BRAC University
+* Dean's List, BRAC University
+* Highest Distinction, BRAC University
+* Merit-Based Scholarship, BRAC University
+
 Teaching
 ======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Service and leadership
+* Teaching Assistant, Discrete Mathematics (CSE230), BRAC University, 2022
+
+Skills
 ======
-* Currently signed in to 43 different slack teams
+* Languages: Python, Java, JavaScript, HTML, CSS, C/C++, SQL, Kotlin, Dart, Shell scripting
+* Technologies: React, Flask, Django, TensorFlow, .NET, MSSQL, Docker, Git CLI, Windows Server, Zabbix, GNS3, Proxmox
+
+Tests and Certifications
+======
+* GRE: 310
+* IELTS: 8.0
