@@ -77,7 +77,11 @@
       <li class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title">{{ education.area }}</div>
-          <div class="cv-item-date">{{ education.endDate }}</div>
+          {% if education.startDate or education.endDate %}
+          <div class="cv-item-date">
+            {% if education.startDate and education.endDate %}{{ education.startDate }} - {{ education.endDate }}{% elsif education.endDate %}{{ education.endDate }}{% else %}{{ education.startDate }}{% endif %}
+          </div>
+          {% endif %}
         </div>
         <div class="cv-item-content">
           <div class="cv-item-subtitle">{{ education.institution }}</div>
@@ -105,10 +109,14 @@
       <li class="cv-item">
         <div class="cv-item-header">
           <div class="cv-item-title">{{ work.position }}</div>
-          <div class="cv-item-date">{{ work.startDate }}{% if work.endDate %} - {{ work.endDate }}{% endif %}</div>
+          {% if work.startDate or work.endDate %}
+          <div class="cv-item-date">
+            {% if work.startDate and work.endDate %}{{ work.startDate }} - {{ work.endDate }}{% elsif work.endDate %}{{ work.endDate }}{% else %}{{ work.startDate }}{% endif %}
+          </div>
+          {% endif %}
         </div>
         <div class="cv-item-content">
-          <div class="cv-item-subtitle">{{ work.company }}</div>
+          <div class="cv-item-subtitle">{{ work.company | default: work.name }}</div>
           {% if work.summary %}
           <div class="cv-item-detail">{{ work.summary }}</div>
           {% endif %}

@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Mashequr Rahman Khan",
-    "email": "mashequr.rahman.khan@g.bracu.ac.bd",
-    "phone": "+8801763307060",
+    "email": "khanmashequr@gmail.com",
+    "phone": "",
     "website": "https://mashequr.github.io",
-    "summary": "Incoming Ph.D. student in Computer Science at Brandeis University advised by Prof. Kostas Solomos. Research interests include web security, large language models, software engineering, program analysis, secure systems, and mutation testing.",
+    "summary": "Ph.D. student in Computer Science at Brandeis University advised by Prof. Kostas Solomos. Research interests include web security, large language models, software engineering, program analysis, software testing, and secure systems.",
     "location": {
       "address": "",
       "postalCode": "",
@@ -27,52 +27,34 @@
   },
   "work": [
     {
-      "name": "IDLC Finance PLC",
-      "position": "Junior Engineer, IT Department",
-      "website": "",
-      "startDate": "2025-01",
-      "endDate": "",
-      "summary": "Worked on infrastructure, security, and in-house software development in a regulated financial environment.",
-      "highlights": [
-        "Managed Active Directory and production infrastructure.",
-        "Worked with React, .NET, MSSQL, Zabbix, GNS3, and Proxmox."
-      ]
-    },
-    {
-      "name": "Invisible Technologies",
-      "position": "Software Developer - Artificial Intelligence",
-      "website": "",
-      "startDate": "2024-01",
-      "endDate": "",
-      "summary": "Worked on production LLM quality and performance, including evaluation and tooling for systems such as Google Gemini and Microsoft Copilot.",
-      "highlights": [
-        "Improved model accuracy and robustness through testing and optimization.",
-        "Built utilities across Python, JavaScript, and Java."
-      ]
-    },
-    {
       "name": "University of Illinois Urbana-Champaign",
-      "position": "Software Engineering Research Intern",
+      "company": "University of Illinois Urbana-Champaign",
+      "position": "Research Intern",
       "website": "",
       "startDate": "2024-06",
       "endDate": "2024-09",
-      "summary": "Worked with Prof. Darko Marinov on mutation testing, equivalent mutant analysis, and LLM-assisted mutant triaging.",
-      "highlights": [
-        "Designed LLM-based filtering techniques and automation scripts for mutant triaging.",
-        "Worked with Java projects, Git CLI, and Maven to improve testing pipelines."
-      ]
+      "summary": "Worked with Prof. Darko Marinov on mutation testing and equivalent mutant analysis.",
+      "highlights": []
     },
     {
-      "name": "British American Tobacco",
-      "position": "Intern, Information and Digital Technology",
+      "name": "IDLC Finance PLC",
+      "company": "IDLC Finance PLC",
+      "position": "Software Engineer",
       "website": "",
-      "startDate": "2023-06",
-      "endDate": "2023-08",
-      "summary": "Worked on market research automation, web scraping, sentiment analysis, and reporting.",
-      "highlights": [
-        "Built Selenium-based scrapers and Python analysis workflows.",
-        "Created reports in Power BI and Excel."
-      ]
+      "startDate": "",
+      "endDate": "",
+      "summary": "",
+      "highlights": []
+    },
+    {
+      "name": "Invisible Technologies",
+      "company": "Invisible Technologies",
+      "position": "Software Developer in AI",
+      "website": "",
+      "startDate": "",
+      "endDate": "",
+      "summary": "",
+      "highlights": []
     }
   ],
   "education": [
@@ -80,7 +62,7 @@
       "institution": "Brandeis University",
       "area": "Ph.D. in Computer Science",
       "studyType": "",
-      "startDate": "2026",
+      "startDate": "",
       "endDate": "",
       "gpa": null,
       "courses": []
@@ -89,31 +71,24 @@
       "institution": "BRAC University",
       "area": "B.Sc. in Computer Science",
       "studyType": "",
-      "startDate": "2019-01",
-      "endDate": "2022-12",
-      "gpa": "3.84",
-      "courses": [
-        "Data Structures",
-        "Algorithms",
-        "Linear Algebra and Fourier Analysis",
-        "Statistics and Probability",
-        "Computer Networks",
-        "Neural Networks",
-        "Simulation and Modeling",
-        "Pattern Recognition"
-      ]
+      "startDate": "",
+      "endDate": "2022",
+      "gpa": null,
+      "courses": []
     }
   ],
   "skills": [
     {
-      "name": "Programming Languages",
+      "name": "Research Areas",
       "level": "",
-      "keywords": ["Python", "Java", "JavaScript", "HTML", "CSS", "C/C++", "SQL", "Kotlin", "Dart", "Shell scripting"]
-    },
-    {
-      "name": "Technologies",
-      "level": "",
-      "keywords": [".NET", "MSSQL", "Windows Server", "Zabbix", "GNS3", "Proxmox", "React", "Django", "Flask", "TensorFlow", "Git CLI", "Docker"]
+      "keywords": [
+        "Web security",
+        "Large language models",
+        "Software engineering",
+        "Program analysis",
+        "Software testing",
+        "Secure systems"
+      ]
     }
   ],
   "languages": [],
@@ -131,27 +106,20 @@
       "name": "Program analysis"
     },
     {
-      "name": "Secure systems"
+      "name": "Software testing"
     },
     {
-      "name": "Mutation testing"
+      "name": "Secure systems"
     }
   ],
   "references": [],
   "publications": [
     {
       "name": "Optimization of Deep CNN-based Bangla Sign Language Recognition using XGBoost classifier",
-      "publisher": "9th International Conference on Computer Technology Applications",
-      "releaseDate": "2023",
-      "website": "",
-      "summary": "Research on Bangla Sign Language recognition using a Deep CNN architecture with XGBoost."
-    },
-    {
-      "name": "Authentication of Devices using Blockchain",
-      "publisher": "Bachelor's Thesis, BRAC University",
-      "releaseDate": "2022",
-      "website": "",
-      "summary": "Bachelor's thesis on blockchain-based device authentication."
+      "publisher": "Proceedings of the 2023 9th International Conference on Computer Technology Applications (ICCTA '23)",
+      "releaseDate": "2023-05-10",
+      "website": "https://doi.org/10.1145/3605423.3605430",
+      "summary": "Conference paper on Bangla sign language recognition using deep convolutional networks and XGBoost."
     }
   ],
   "presentations": [],
@@ -159,7 +127,7 @@
     {
       "course": "Discrete Mathematics (CSE230)",
       "institution": "BRAC University",
-      "date": "2022-10",
+      "date": "2022",
       "role": "Teaching Assistant",
       "description": ""
     }
