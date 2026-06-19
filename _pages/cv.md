@@ -33,6 +33,7 @@ Professional Experience
 ======
 * Software Engineer, IDLC Finance PLC
 * Software Developer in AI, Invisible Technologies
+* Intern - Information and Digital Technology, British American Tobacco Bangladesh
 
 Publications
 ======

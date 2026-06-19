@@ -55,6 +55,16 @@
       "endDate": "",
       "summary": "",
       "highlights": []
+    },
+    {
+      "name": "British American Tobacco Bangladesh",
+      "company": "British American Tobacco Bangladesh",
+      "position": "Intern - Information and Digital Technology",
+      "website": "",
+      "startDate": "",
+      "endDate": "",
+      "summary": "",
+      "highlights": []
     }
   ],
   "education": [
@@ -127,10 +137,18 @@
     {
       "course": "Discrete Mathematics (CSE230)",
       "institution": "BRAC University",
-      "date": "2022",
+      "date": "2022-10",
       "role": "Teaching Assistant",
-      "description": ""
+      "description": "October 2022 - December 2022"
     }
   ],
-  "portfolio": []
+  "portfolio": [
+    {
+      "name": "Authentication of Devices using Blockchain",
+      "category": "Thesis",
+      "date": "2022",
+      "url": "",
+      "description": "Undergraduate thesis completed at BRAC University in 2022."
+    }
+  ]
 }
